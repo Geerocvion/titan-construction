@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Titan Construction & Projects — building, renovations, roofing and project solutions.">
+  <meta name="theme-color" content="#10243a">
+  <title>Titan Construction & Projects | Build with Confidence</title>
+  <style>
+    :root{--navy:#10243a;--blue:#1e4262;--orange:#f29b38;--ink:#172536;--muted:#627184;--light:#f4f7fa;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:white;position:sticky;top:0;z-index:10}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:900;letter-spacing:.5px;font-size:1.08rem}.brand span{color:var(--orange)}
+    nav{display:flex;gap:22px;align-items:center;font-size:.92rem}nav a:hover{color:var(--orange)}
+    .nav-cta,.btn{display:inline-block;background:var(--orange);color:#172536;padding:12px 18px;border-radius:6px;font-weight:800}
+    .hero{color:white;background:linear-gradient(90deg,rgba(8,24,40,.94),rgba(8,24,40,.66)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:570px;display:flex;align-items:center}
+    .hero-copy{max-width:680px;padding:86px 0}.eyebrow{color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,7vw,4.8rem);line-height:1.04;margin:15px 0 20px;letter-spacing:-1.8px}
+    .hero p{font-size:1.12rem;color:#e4eaf0;max-width:570px;margin-bottom:28px}.btn-outline{display:inline-block;border:1px solid #d8e0e8;color:white;padding:11px 18px;border-radius:6px;margin-left:8px;font-weight:700}
+    section{padding:76px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:8px 0 12px;color:var(--navy)}.section-head p,.muted{color:var(--muted)}
+    .about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+    .about-photo{min-height:340px;border-radius:12px;background:url('https://images.unsplash.com/photo- строитель?auto=format&fit=crop&w=1000&q=80') center/cover;background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85')}
+    .ticks{padding:0;list-style:none}.ticks li{margin:12px 0}.ticks li:before{content:"✓";color:#d47b19;font-weight:900;margin-right:10px}
+    .services{background:var(--light)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;padding:25px;border-radius:10px;border:1px solid #e5ebf0;box-shadow:0 8px 24px rgba(16,36,58,.05)}
+    .icon{width:44px;height:44px;border-radius:9px;background:#fff0df;color:#a95b08;display:grid;place-items:center;font-size:1.3rem;font-weight:900}
+    .card h3{margin:15px 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{height:230px;border-radius:10px;overflow:hidden;position:relative;background:#dce4eb}
+    .project img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.project:hover img{transform:scale(1.05)}
+    .project span{position:absolute;bottom:0;left:0;right:0;color:white;padding:35px 16px 14px;font-weight:800;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+    .note{font-size:.82rem;color:var(--muted);margin-top:12px}
+    .banner{background:var(--navy);color:white;padding:54px 0}.banner-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.banner h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:0 0 8px}.banner p{margin:0;color:#d6e0e9}
+    .contact{background:var(--light)}.contact-box{background:white;padding:26px;border-radius:10px;border:1px solid #e4eaf0}
+    label{display:block;font-weight:700;font-size:.9rem;margin:13px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5df;border-radius:6px;font:inherit;background:white}textarea{min-height:110px;resize:vertical}
+    button{border:0;cursor:pointer;font:inherit;margin-top:15px;width:100%}.contact-lines p{margin:12px 0;color:var(--muted)}
+    footer{background:#0a1928;color:#dbe3eb;padding:28px 0;font-size:.9rem}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .wa{position:fixed;right:18px;bottom:18px;background:#20b968;color:white;padding:13px 17px;border-radius:30px;font-weight:800;box-shadow:0 5px 20px #0003;z-index:20}
+    @media(max-width:760px){nav{display:none}.hero{min-height:520px}.about-grid,.contact-grid{grid-template-columns:1fr}.cards,.projects{grid-template-columns:1fr 1fr}.banner-inner{align-items:flex-start;flex-direction:column}.about-photo{min-height:240px}}
+    @media(max-width:480px){.cards,.projects{grid-template-columns:1fr}.project{height:210px}.btn-outline{margin:12px 0 0}.hero-copy{padding:68px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">TITAN <span>CONSTRUCTION</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="#contact">Get a Quote</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap"><div class="hero-copy">
+      <div class="eyebrow">Construction • Renovations • Project Solutions</div>
+      <h1>Building with quality. Delivering with pride.</h1>
+      <p>From new builds to renovations, Titan Construction & Projects helps turn your plans into spaces built to last.</p>
+      <a class="btn" href="#contact">Request a Quote</a><a class="btn-outline" href="#projects">View Our Work</a>
+    </div></div>
+  </section>
+  <section id="about"><div class="wrap about-grid">
+    <div class="about-photo" role="img" aria-label="Modern commercial building"></div>
+    <div><div class="eyebrow">Who we are</div><div class="section-head"><h2>Solid workmanship from the ground up.</h2><p>Titan Construction & Projects is a demo business created to show how a professional contractor website can present services, build trust and make it easy for customers to enquire.</p></div>
+      <ul class="ticks"><li>Clear communication from start to finish</li><li>Practical solutions for different project needs</li><li>Careful attention to quality and detail</li></ul>
+      <a class="btn" href="#contact">Talk to our team</a>
+    </div>
+  </div></section>
+  <section class="services" id="services"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">What we do</div><h2>Construction services</h2><p>A clear overview of the services your business offers helps customers find the right team for their project.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">⌂</div><h3>New Builds</h3><p>Building project support for residential and commercial spaces, from planning through construction.</p></article>
+      <article class="card"><div class="icon">↗</div><h3>Renovations</h3><p>Refresh and improve existing spaces with thoughtful renovation and upgrade solutions.</p></article>
+      <article class="card"><div class="icon">▤</div><h3>Roofing</h3><p>Roof installation, repairs and maintenance to help protect your property.</p></article>
+      <article class="card"><div class="icon">▧</div><h3>Painting & Finishing</h3><p>Interior and exterior finishing that gives projects a clean, professional look.</p></article>
+      <article class="card"><div class="icon">⚒</div><h3>Brickwork & Plastering</h3><p>Quality masonry and plastering work for new projects and property improvements.</p></article>
+      <article class="card"><div class="icon">◎</div><h3>Project Support</h3><p>Coordinated project assistance and communication to keep work moving forward.</p></article>
+    </div>
+  </div></section>
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Our portfolio</div><h2>Project inspiration</h2><p>Example project imagery for this demo layout. Replace these with the company's real completed work before publishing for a client.</p></div>
+    <div class="projects">
+      <div class="project"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Contemporary residential property"><span>Residential Build</span></div>
+      <div class="project"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Modern commercial building"><span>Commercial Property</span></div>
+      <div class="project"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" alt="Architectural construction plans"><span>Planning & Design</span></div>
+    </div>
+    <p class="note">Demo portfolio only. Images are illustrative and are not claimed as Titan's completed projects.</p>
+  </div></section>
+  <section class="banner"><div class="wrap banner-inner"><div><h2>Planning your next project?</h2><p>Tell us what you have in mind and request a quotation.</p></div><a class="btn" href="#contact">Start an Enquiry</a></div></section>
+  <section class="contact" id="contact"><div class="wrap contact-grid">
+    <div><div class="eyebrow">Get in touch</div><div class="section-head"><h2>Let's discuss your project.</h2><p>Use the enquiry form to send a project brief. In a real client website, add the company's verified contact details here.</p></div>
+      <div class="contact-lines"><p><strong>Phone:</strong> Add business phone number</p><p><strong>Email:</strong> Add business email address</p><p><strong>Service area:</strong> Add town, province and operating area</p></div>
+    </div>
+    <form class="contact-box" id="quoteForm"><h3>Request a quote</h3>
+      <label for="name">Your name</label><input id="name" required placeholder="e.g. Thabo Mokoena">
+      <label for="phone">Your phone number</label><input id="phone" required type="tel" placeholder="e.g. 082 123 4567">
+      <label for="service">Service needed</label><select id="service"><option>New build</option><option>Renovation</option><option>Roofing</option><option>Painting & finishing</option><option>Other</option></select>
+      <label for="message">Tell us about your project</label><textarea id="message" placeholder="Briefly describe the work and project location"></textarea>
+      <button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+      <p class="note">Demo form: replace the WhatsApp number in the website code before showing this as a live client enquiry form.</p>
+    </form>
+  </div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>TITAN CONSTRUCTION & PROJECTS</strong><br><span>Demo website by BuildWeb SA</span></div><div>© <span id="year"></span> Titan Construction. Demo project.</div></div></footer>
+<a class="wa" href="#contact" aria-label="Contact us">WhatsApp Us</a>
+<script>
+  // IMPORTANT: Replace this demo number with the client's WhatsApp number.
+  // Use South African international format without + or spaces, e.g. 27821234567.
+  const WHATSAPP_NUMBER = "27700000000";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("quoteForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value.trim();
+    const text = `Hello Titan Construction, my name is ${name}. My phone number is ${phone}. I need help with: ${service}. Project details: ${message}`;
+    if (WHATSAPP_NUMBER === "27700000000") {
+      alert("This is a demo number. Replace WHATSAPP_NUMBER in the code with the company's real WhatsApp number before publishing.");
+      return;
+    }
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank");
+  });
+</script>
+</body>
+</html>
